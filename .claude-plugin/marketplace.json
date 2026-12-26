@@ -1,0 +1,13 @@
+{
+  "name": "ktgw",
+  "description": "仕事で使う AI エージェント用の skill",
+  "owner": { "name": "ktgwShota" },
+  "plugins": [
+    {
+      "name": "evidence-research",
+      "source": "./knowledge/evidence-research",
+      "category": "knowledge",
+      "description": "原文の引用で確かめた情報だけを根拠に結論を出す調査"
+    }
+  ]
+}
